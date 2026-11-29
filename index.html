@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoList</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="todo.js" defer></script>
+</head>
+<body>
+    
+    <h1>ToDO List</h1>
+
+    <input type="text" name="item" id="task" placeholder="Enter the task here ..">
+    <button type="button" name="submit"  onclick="addItem()">Submit</button>
+    <button type="button" name="Clear List" onclick="document.getElementById('todolist').innerHTML=''">Clear List</button>
+
+    <ol id="todolist"></ol>
+</body>
+</html>
