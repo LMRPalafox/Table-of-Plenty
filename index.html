@@ -1,22 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ToDoList</title>
-    
-    <link rel="stylesheet" href="style.css">
-    <script src="todo.js" defer></script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Table of Plenty Home</title>
+ <link rel="stylesheet" href="css/Style.css">
+ <script src="js/main.js"></script>
 </head>
 <body>
-    
-    <h1>ToDO List</h1>
+    <h1 id="WebTitle">Table of Plenty</h1>
+ <header>
+ <nav id="navigation">
+ <p><a href="#reviews">Reviews</a> | <a href="#gallery">Gallery</a> | <a href="#about">About Us</a> | <a href="#contact">Contact</a></p>
+ </nav>
+ </header>
 
-    <input type="text" name="item" id="task" placeholder="Enter the task here ..">
-    <button type="button" name="submit"  onclick="addItem()">Submit</button>
-    <button type="button" name="Clear List" onclick="document.getElementById('todolist').innerHTML=''">Clear List</button>
-
-    <ol id="todolist"></ol>
+ <table border="1" width="30%"> <!--space between table and border attribute. -->
+ <tr>
+ <td>
+ <h3>Portfolio Highlights</h3>
+ <ul>
+ <li>Responsive HTML Layout for KOI Student Portal</li>
+ <li>Mock E-commerce Store Project (Capstone)</li>
+ <li>Accessible Form Design Assignment</li>
+ <li>Interactive Countdown Widget (KOI Hackathon)</li>
+ <li>Landing Page for ICT726 Web Project</li>
+ </ul>
+ </td>
+ 
+ </tr>
+ </table>
+ <h3>Peer & Tutor Feedback</h3>
+ <table border="1" width="100%">
+ <tr>
+ <td>Mubashir consistently delivers clean and creative front-end work. - Peer 
+Review</td>
+ <td>His UI design skills and attention to accessibility are impressive. - Lecturer 
+Feedback</td>
+ <td>Very reliable and strong team contributor. - Group Project Member</td>
+ </tr>
+ </table>
+ <footer style="text-align:center;">
+ © 2026 Table of Plenty | King’s Own Institute (KOI)
+ </footer>
 </body>
 </html>
