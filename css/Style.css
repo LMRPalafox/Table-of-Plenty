@@ -107,39 +107,124 @@ article.restaurant-card .restaurant-info .rstbtn {
   transition: background-color 0.3s;
  padding: 10px; 
 }
-
-/* Table styling */
-table {
- width: 30%;
+/* review page styling */
+section.restaurant-review-header {
+ width: 100%;
+ height: auto;
  border-collapse: collapse;
- margin-bottom: 20px;
+ margin-bottom: 1px;
+ box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+ font-family: 'Raleway', sans-serif;
+}
+section.restaurant-review-header .restaurant-image-review {
+ width: 100%;
+ aspect-ratio: 16/9;
+ object-fit: fill;
+ border-radius: 8px;
+}
+section.restaurant-review-header .review-header-restoinfo{
+ width: 100%;
+ display: grid;
+ grid-template-columns: repeat(2, 1fr);
+ gap: 20px;
+ align-items: start;
+}
+.review-header-left h2 {
+    margin: 0;
+}
+.review-header-right h2 {
+    margin: 0;
+}
+section.restaurant-review-header .review-header-left {
+ width: 100%;
+ border-radius: 8px;
+  font-family: 'Raleway', sans-serif;
+}
+section.restaurant-review-header .review-header-right {
+ width: 100%;
+ border-radius: 8px;
+ text-align: right;
+ font-family: 'Raleway', sans-serif;
+}
+section.restaurant-review-header .review-header-right .rstbtn {
+  
+  background-color: #79462f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+ padding: 10px 25px; 
+}
+article.restaurant-review-card {
+ width: 100%;
+ height: auto;
+ border-collapse: collapse;
+ margin-top: 10px;
+ margin-bottom: 1px;
  background-color: #fff9ef;
  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
  font-family: 'Raleway', sans-serif;
 }
-table td {padding: 20px;
- vertical-align: top;
- border: 1px solid #ddd;
+article.restaurant-review-card .review-card-review-comment {
+  display: grid;
+  grid-template-columns: 60px auto;
+  gap: 1px;
+ width: 100%;
+ height: auto;
+ border-collapse: collapse;
+ margin-top: 10px;
+ margin-bottom: 1px;
+ background-color: #fff9ef;
+ box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+ font-family: 'Raleway', sans-serif;
 }
-h3 {
- color: #2c3e50;
- margin-bottom: 15px;
- font-size: 1.4em;
+article.restaurant-review-card .review-card-review-comment .restaurant-image-avatar {
+ width: 50px;
+ height: 50px;
+ object-fit: fill;
+ border-radius: 8px;
 }
-/* List styling */
-ul {
- list-style-type: none;
- padding-left: 20px;
+/* Gallery*/
+section.restaurant-section-gallery {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  
 }
-ul li {
- margin-bottom: 10px;
- position: relative;
+section.restaurant-section-gallery > h2 {
+    grid-column: 1 / -1;
 }
-ul li::before {
- content: '•';
- color: #3498db;
- position: absolute;
- left: -20px;
+section.restaurant-section-gallery article.restaurant-card {
+ width: 100%;
+ height: auto;
+ border-collapse: collapse;
+ margin-bottom: 1px;
+ background-color: #fff9ef;
+ box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+ font-family: 'Raleway', sans-serif;
+}
+
+section.restaurant-section-gallery article.restaurant-card .restaurant-image {
+ width: 100%;
+ aspect-ratio: 16/9;
+ object-fit: cover;
+ border-radius: 8px;
+}
+
+section.restaurant-section-gallery article.restaurant-card .restaurant-info {
+ padding: 10px; 
+}
+section.restaurant-section-gallery article.restaurant-card .restaurant-info .rstbtn {
+  width: 99%;
+  background-color: #79462f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+ padding: 10px; 
 }
 /* Links */
 a {
