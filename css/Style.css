@@ -97,7 +97,7 @@ article.restaurant-card .restaurant-image {
 article.restaurant-card .restaurant-info {
  padding: 10px; 
 }
-article.restaurant-card .restaurant-info .rstbtn {
+/* article.restaurant-card .restaurant-info .rstbtn {
   width: 99%;
   background-color: #79462f;
   color: white;
@@ -106,7 +106,7 @@ article.restaurant-card .restaurant-info .rstbtn {
   cursor: pointer;
   transition: background-color 0.3s;
  padding: 10px; 
-}
+} */
 /* review page styling */
 section.restaurant-review-header {
  width: 100%;
@@ -147,7 +147,7 @@ section.restaurant-review-header .review-header-right {
  font-family: 'Raleway', sans-serif;
 }
 section.restaurant-review-header .review-header-right .rstbtn {
-  
+  width: 30%;
   background-color: #79462f;
   color: white;
   border: none;
@@ -216,7 +216,28 @@ section.restaurant-section-gallery article.restaurant-card .restaurant-image {
 section.restaurant-section-gallery article.restaurant-card .restaurant-info {
  padding: 10px; 
 }
-section.restaurant-section-gallery article.restaurant-card .restaurant-info .rstbtn {
+/* section.restaurant-section-gallery article.restaurant-card .restaurant-info .rstbtn {
+  width: 99%;
+  background-color: #79462f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+ padding: 10px; 
+} */
+/*contact form styling */
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #fff9ef;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 8px;
+}
+/* button styling */
+button { 
   width: 99%;
   background-color: #79462f;
   color: white;
@@ -300,4 +321,58 @@ footer {
     footer {
         font-size: 0.8em;
     }
+}
+/* Large text size for accessibility */
+body.large-text {
+    font-size: 125%;
+}
+div.accessibility-buttons{
+ width: 100%;
+ display: grid;
+ grid-template-columns: 1fr auto auto;
+ gap: 10px;
+ align-items: center;
+ font-family: 'Raleway', sans-serif;
+}
+div.accessibility-buttons button.accsbutton {
+  width: auto;
+  background-color: #79462f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  padding: 10px; 
+}
+/* High contrast mode for accessibility */
+body.high-contrast {
+    background-color: #000;
+    color: #FFF;
+}
+
+body.high-contrast .restaurant-card,
+body.high-contrast .restaurant-review-card,
+body.high-contrast .restaurant-review-card div,
+body.high-contrast section,
+body.high-contrast #contact-form {
+    background-color: #000;
+    color: #FFF;
+    border: 1px solid #FFF;
+}
+
+body.high-contrast h1,
+body.high-contrast h2,
+body.high-contrast h3,
+body.high-contrast h4 {
+    color: #FFF;
+}
+body.high-contrast a {
+    color: #FFFF00;
+}
+
+body.high-contrast button,
+body.high-contrast button.rstbtn,
+body.high-contrast button.accsbutton {
+    background-color: #FFFF00;
+    color: #000;
 }
