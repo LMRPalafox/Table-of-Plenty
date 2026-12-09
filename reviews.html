@@ -32,7 +32,7 @@
                </div>
                <div class="review-header-right">
                 <p>Cuisine: Japanese</p>
-                <button type="button" onclick="window.location.href='reviews.html'" class="rstbtn">Add Review</button>
+                <button type="button" class="rstbtn"  onclick="toggleReview()"  aria-controls="new-review" aria-expanded="false">Add Review</button>
                </div>
              </div>
    </section>
@@ -41,9 +41,33 @@
 
     
            <article class="restaurant-review-card">
+                    <div id="new-review" hidden>
+            <h3>Write your review</h3>
+
+            <label for="review-name">Name</label>
+            <input type="text" id="review-name">
+
+            <label for="review-rating">Rating</label>
+            <select id="review-rating">
+                <option>5</option>
+                <option>4</option>
+                <option>3</option>
+                <option>2</option>
+                <option>1</option>
+            </select>
+
+            <label for="review-message">Your Review</label>
+            <textarea id="review-message" rows="5"></textarea>
+
+            <button type="button" class="rstbtn" disabled>
+                Submit Review
+            </button>
+
+            <p>Review submission is unavailable in this prototype.</p>
+        </div>
              <div class="review-card-review-comment">
               <img src="assets/images/default-avatar-profile-icon-of-social-media-user-vector.jpg"
-                  alt="Sample Japanese Restaurant Image" class="restaurant-image-avatar">
+                  alt="placeholder portrait of John Doe" class="restaurant-image-avatar">
                   <div >
                     <h4>John Doe</h4>
                     <p>Rating: 5/5</p>
@@ -52,7 +76,7 @@
              </div>
              <div class="review-card-review-comment">
               <img src="assets/images/default-avatar-profile-icon-of-social-media-user-vector.jpg"
-                  alt="Sample Japanese Restaurant Image" class="restaurant-image-avatar">
+                  alt="placeholder portrait of Jane Smith" class="restaurant-image-avatar">
                   <div>
                     <h4>Jane Smith</h4>
                     <p>Rating: 4/5</p>

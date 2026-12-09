@@ -32,3 +32,11 @@ document.addEventListener("DOMContentLoaded", function () {
         document.body.classList.add("high-contrast");
     }
 });
+
+function toggleReview() {
+    const review = document.getElementById("new-review");
+    review.hidden = !review.hidden;
+
+    document.querySelector('[aria-controls="new-review"]')
+        .setAttribute("aria-expanded", !review.hidden);
+}

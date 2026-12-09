@@ -68,7 +68,12 @@ section.restaurant-search {
   align-items: center;
   margin: 20px;
 }
-section.restaurant-search input[type="text"] {
+section.restaurant-search form {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+section.restaurant-search form input[type="text"] {
   width: 50%;
   padding: 10px;
   border: 1px solid #ccc;
@@ -185,6 +190,19 @@ article.restaurant-review-card .review-card-review-comment .restaurant-image-ava
  object-fit: fill;
  border-radius: 8px;
 }
+#new-review[hidden] {
+    display: none;
+}
+div#new-review {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #fff9ef;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 8px;
+}
 /* Gallery*/
 section.restaurant-section-gallery {
   width: 100%;
@@ -250,6 +268,7 @@ button {
 /* Links */
 a {
  color: black;
+ font-weight: bold;
  text-decoration: none;
  transition: color 0.3s;
 }
@@ -267,60 +286,6 @@ footer {
  color: white;padding: 15px;
  border-radius: 8px;
  margin-top: 20px;
-}
-
-/* Tablet devices */
-@media (max-width: 768px) {
-    body {
-        padding: 15px;
-    }
-
-    header h1 {
-        font-size: 2em;
-    }
-
-    table td {
-        padding: 12px;
-    }
-
-    h3 {
-        font-size: 1.2em;
-    }
-}
-
-/* Mobile devices */
-@media (max-width: 480px) {
-    body {
-        padding: 10px;
-    }
-
-    header {
-        padding: 15px;
-    }
-
-    header h1 {
-        font-size: 1.6em;
-    }
-
-    h2 {
-        font-size: 1.3em;
-    }
-
-    table,
-    tbody,
-    tr,
-    td {
-        display: block;
-        width: 100%;
-    }
-
-    table td {
-        padding: 15px;
-    }
-
-    footer {
-        font-size: 0.8em;
-    }
 }
 /* Large text size for accessibility */
 body.large-text {
@@ -375,4 +340,88 @@ body.high-contrast button.rstbtn,
 body.high-contrast button.accsbutton {
     background-color: #FFFF00;
     color: #000;
+}
+/* Tablet devices */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    table td {
+        padding: 12px;
+    }
+
+    h3 {
+        font-size: 1.2em;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 1.6em;
+    }
+
+    h2 {
+        font-size: 1.3em;
+    }
+
+    table,
+    tbody,
+    tr,
+    td {
+        display: block;
+        width: 100%;
+    }
+
+    table td {
+        padding: 15px;
+    }
+
+    footer {
+        font-size: 0.8em;
+    }
+}
+/* Restaurant Card Tablet layout */
+@media screen and (max-width: 1024px) {
+    section.restaurant-section,
+    section.restaurant-section-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Restaurant Card Mobile layout */
+@media screen and (max-width: 600px) {
+    section.restaurant-section,
+    section.restaurant-section-gallery {
+        grid-template-columns: 1fr;
+    }
+    section.restaurant-review-header div.review-header-restoinfo {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 10px;
+    }
+
+    section.restaurant-review-header div.review-header-right {
+        text-align: left;
+        width: 100%;
+    }
+
+    section.restaurant-review-header div.review-header-right button.rstbtn {
+        width: 100%;
+        box-sizing: border-box;
+    }
 }
